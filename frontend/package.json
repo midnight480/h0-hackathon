@@ -45,7 +45,8 @@
     "postcss": "^8.5.29",
     "tailwindcss": "^4.3.3",
     "typescript": "5.9.3",
-    "vitest": "^4.1.11"
+    "vite": "^8.4.6",
+    "vitest": "^4.1.12"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
